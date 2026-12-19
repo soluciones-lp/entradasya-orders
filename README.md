@@ -7,7 +7,7 @@
 | **Puerto** | 3003 |
 | **Base de datos** | `orders_db` (usuario `orders_user`) |
 | **Llama a** | `events`, `payments`, `tickets` y `notifications` |
-| **Contrato** | [contratos/orders.md](../../contratos/orders.md), [acuerdos globales](../../contratos/00-acuerdos-globales.md), y los contratos de [events](../../contratos/events.md), [payments](../../contratos/payments.md), [tickets](../../contratos/tickets.md) y [notifications](../../contratos/notifications.md) |
+| **Contrato** | [contratos/orders.md](https://github.com/soluciones-lp/eventos/blob/main/contratos/orders.md), [acuerdos globales](https://github.com/soluciones-lp/eventos/blob/main/contratos/00-acuerdos-globales.md), y los contratos de [events](https://github.com/soluciones-lp/eventos/blob/main/contratos/events.md), [payments](https://github.com/soluciones-lp/eventos/blob/main/contratos/payments.md), [tickets](https://github.com/soluciones-lp/eventos/blob/main/contratos/tickets.md) y [notifications](https://github.com/soluciones-lp/eventos/blob/main/contratos/notifications.md) |
 
 Gestiona las compras y **coordina** a los demás servicios durante el proceso. Es el servicio con más dependencias del sistema.
 
@@ -61,7 +61,7 @@ Gestiona las compras y **coordina** a los demás servicios durante el proceso. E
 
 ## Cómo ejecutarlo
 
-**Requisitos:** Node.js 20 o superior (trae `fetch` incluido), y PostgreSQL con `orders_db` creada (ver [infra/postgres/init.sql](../../infra/postgres/init.sql)).
+**Requisitos:** Node.js 20 o superior (trae `fetch` incluido), y PostgreSQL con `orders_db` creada (ver [infra/postgres/init.sql](https://github.com/soluciones-lp/eventos/blob/main/infra/postgres/init.sql)).
 
 ```bash
 cp .env.example .env

@@ -197,7 +197,7 @@ function validatePurchase(b) {
   return fields;
 }
 
-// ---------------- Rutas públicas: ../../contratos/orders.md ----------------
+// ---------------- Rutas públicas: https://github.com/soluciones-lp/eventos/blob/main/contratos/orders.md ----------------
 
 app.post('/orders', requireAuth('cliente'), asyncHandler(async (req, res) => {
   const rid = req.id;
