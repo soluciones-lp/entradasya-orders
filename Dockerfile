@@ -12,7 +12,8 @@ RUN --mount=type=cache,target=/root/.npm \
 
 # ---- Etapa 2: ejecución ----
 FROM alpine:3.24
-RUN apk add --no-cache nodejs && adduser -D -H appuser
+# apk upgrade: instala los parches de seguridad publicados después de la imagen base
+RUN apk upgrade --no-cache && apk add --no-cache nodejs && adduser -D -H appuser
 WORKDIR /app
 ENV NODE_ENV=production
 COPY --from=deps /app/node_modules ./node_modules
